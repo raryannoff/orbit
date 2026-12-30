@@ -1,0 +1,511 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    position: absolute;
+    background-color: black;
+}
+
+.solarsystem {
+    gap: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+    position: relative;
+}
+
+.sun {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #fff700, #ffae00, #ff4d00);
+    box-shadow: 0 0 50px orange, 0 0 50px red, 0 0 50px yellow;
+    position: absolute;
+}
+
+
+/* Stars */
+
+.stars {
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        radial-gradient(3px 3px at 10% 20%, white, transparent),
+        radial-gradient(3px 3px at 30% 80%, white, transparent),
+        radial-gradient(3px 3px at 70% 30%, white, transparent),
+        radial-gradient(3px 3px at 90% 70%, white, transparent),
+        radial-gradient(2px 2px at 50% 50%, white, transparent),
+        radial-gradient(3px 3px at 20% 60%, white, transparent),
+        radial-gradient(3px 3px at 80% 10%, white, transparent),
+        radial-gradient(3px 3px at 60% 90%, white, transparent);
+
+    background-size:
+        200px 200px,
+        250px 250px,
+        300px 300px,
+        350px 350px,
+        400px 400px,
+        220px 220px,
+        280px 280px,
+        320px 320px;
+
+    animation: starsMove 10s linear infinite;
+
+    z-index: -2;
+}
+
+
+@keyframes starsMove {
+
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-100px);
+    }
+
+}
+
+
+
+/* Planets */
+
+.orbit{
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: absolute;
+}
+
+.mercury, .venus, .earth, .moon, .mars, .jupiter, .saturn, .uranus, .neptune {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    left: 0;
+    transform: translate(-50%, -50%);
+}
+
+/* Mercury */
+
+.orbitmercury {
+    height: 150px;
+    width: 150px;
+}
+
+.mercury {
+    height: 20px;
+    width: 20px;
+    background-image: url(./Assets/mercury.png);
+    box-shadow: 0 0 6px rgba(190, 180, 165, 0.7),inset -5px -3px 6px rgba(0, 0, 0, 0.9);
+}
+
+
+
+/* Venus */
+
+.orbitvenus {
+    height: 250px;
+    width: 250px;
+}
+
+.venus {
+    height: 50px;
+    width: 50px;
+    background-image: url(./Assets/venus.png);
+    box-shadow: 0 0 12px rgba(255, 183, 77, 0.65),inset -8px -5px 10px rgba(62, 28, 0, 0.8);
+}
+
+
+/* Earth */
+
+.orbitearth {
+    height: 400px;
+    width: 400px;
+}
+
+.earth {
+    height: 40px;
+    width: 40px;
+    background-image: url(./Assets/earth.png);
+    box-shadow: 0 0 8px rgba(75, 156, 211, 0.7), inset -3px -3px 5px rgba(0, 0, 0, 0.8);
+}
+
+/* Moon Orbit */
+
+.orbitmoon {
+    position: absolute;
+
+    top: -15px;
+    left: -15px;
+    width: 70px;
+    height: 70px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 1px solid rgba(243, 215, 215, 0.35);
+}
+
+.moon {
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    background-image: url(./Assets/moon.jpg);
+    box-shadow: 0 0 5px rgba(230, 230, 230, 0.7),inset -3px -2px 4px rgba(0, 0, 0, 0.8);
+}
+
+/* Mars */
+
+.orbitmars {
+    height: 550px;
+    width: 550px;
+}
+
+.mars {
+    height: 35px;
+    width: 35px;
+    background-image: url(./Assets/mars.png);
+    box-shadow:0 0 8px rgba(255, 82, 44, 0.7),inset -7px -4px 8px rgba(40, 0, 0, 0.85);
+}
+
+/* Jupiter */
+
+.orbitjupiter {
+    height: 700px;
+    width: 700px;
+}
+
+.jupiter {
+    height: 50px;
+    width: 50px;
+    background-image: url(./Assets/jupiter.png);
+    box-shadow: 0 0 12px rgba(223, 173, 120, 0.65),inset -10px -6px 12px rgba(36, 16, 3, 0.85);
+}
+
+/* Saturn */
+
+.orbitsaturn {
+    height: 850px;
+    width: 850px;
+}
+
+.saturn {
+    height: 70px;
+    width: 70px;
+    background-image: url(./Assets/saturn.png);
+    box-shadow: 0 0 14px rgba(255, 220, 145, 0.65),inset -10px -6px 12px rgba(50, 30, 5, 0.75);
+}
+
+/* Uranus */
+
+.orbituranus {
+    height: 1000px;
+    width: 1000px;
+}
+
+.uranus {
+    height: 70px;
+    width: 70px;
+    background-image: url(./Assets/uranus.png);
+    box-shadow: 0 0 14px rgba(95, 230, 255, 0.7),inset -10px -6px 12px rgba(0, 40, 55, 0.75);
+}
+
+
+/* Neptune */
+
+.orbitneptune {
+    height: 1200px;
+    width: 1200px;
+}
+
+.neptune {
+    height: 70px;
+    width: 70px;
+    background-image: url(./Assets/neptune.png);
+    box-shadow: 0 0 15px rgba(50, 100, 255, 0.8),inset -10px -6px 12px rgba(0, 5, 55, 0.85);
+}
+
+/* Orbit Animation */
+
+.orbitmercury { animation: orbit-spin 8s linear infinite; }
+.orbitvenus   { animation: orbit-spin 12s linear infinite; }
+.orbitearth   { animation: orbit-spin 16s linear infinite; }
+.orbitmars    { animation: orbit-spin 20s linear infinite; }
+.orbitjupiter { animation: orbit-spin 28s linear infinite; }
+.orbitsaturn  { animation: orbit-spin 35s linear infinite; }
+.orbituranus  { animation: orbit-spin 45s linear infinite; }
+.orbitneptune { animation: orbit-spin 55s linear infinite; }
+.orbitmoon    { animation: orbit-spin 5s linear infinite; }
+
+@keyframes orbit-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Display Section Start here */
+
+.info-button {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1001; /* Sits completely above the planets */
+    padding: 10px 18px;
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: sans-serif;
+    backdrop-filter: blur(5px);
+    transition: background 0.3s;
+}
+
+.info-button:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.aboutsection { 
+    display: none;
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(5px);
+    z-index: 1002; 
+    color: white;
+    font-family: sans-serif;
+}
+
+.aboutsection .about-content{
+    color: black;
+    height: 100%;
+    width: 100%;
+    border-radius: 12px;
+    padding: 20px 60px 20px 60px;
+    
+}
+
+/* Close button inside overlay */
+.close-button {
+    background-color:#007bff;
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    right: 20px;
+    top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.close-button:hover {
+    background: #ff3300;
+}
+
+
+/* About Planets */
+.about-planets {
+    color: black;
+    height: 100%;
+    border-radius: 12px;
+    padding: 20px 60px 20px 60px;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 20px;
+    background-color: rgba(219, 218, 218, 0.671);
+    backdrop-filter: blur(5px);
+}
+
+.about-planets h3 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 12px;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-planets p {
+    font-size: 16px;
+    color: #e2e8f0;
+}
+
+
+.about-planets h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #cbd5e1;
+    margin: 16px 0 8px 0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+.about-planets ul {
+    list-style-type: none;
+    margin-top: 15px;
+}
+
+
+.about-planets li {
+    font-size: 15px;
+    line-height: 1.5;
+    color: #e2e8f0;
+    margin-bottom: 12px;
+    padding-left: 14px;
+    position: relative;
+}
+
+.about-planets strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow-y: auto;
+}
+
+.about-content h1{
+    font-size: 36px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 16px;
+}
+
+.about-content p{
+    font-size: 16px;
+    margin-bottom: 32px;
+    color: #4a5568;
+}
+
+/* Form Container */
+
+.form-content {
+    color: rgb(255, 255, 255);
+    height: 100%;
+    border-radius: 12px;
+    padding: 20px;
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-content h2 {
+    color: white;
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.form-content .input {
+    height: 40px;
+    width: 100%;
+    border-radius: 12px;
+    padding: 20px 60px 20px 60px;
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+.form-content .nameinput{
+    height: 50px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 20px 60px 20px 60px;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.form-content .emailinput{
+    height: 50px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 20px 60px 20px 60px;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.form-content .passwordinput{
+    height: 50px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 20px 60px 20px 60px;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.form-content .signup-button {
+    margin-left: auto;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+    padding: 20px 60px 20px 60px;
+    margin-right: auto;
+    height: 40px;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    padding: 20px 60px 20px 60px;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.form-content .signup-button:hover {
+    background: #ff3300;
+    color: white;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: all 0.3s ease;
+}
+
+.form-content .signup-button:active {
+    background: #ff3300;
+    color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transform: scale(0.95);
+}
+
+.form-content .input:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    margin-right: 20px;
+}

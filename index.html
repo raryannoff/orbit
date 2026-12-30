@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="stars"></div>
+  <div class="solarsystem">
+    <div class="sun"></div>
+
+    <!-- Mercury -->
+    <div class="orbit orbitmercury">
+      <div class="mercury"></div>
+    </div>
+
+    <!-- Venus -->
+    <div class="orbit orbitvenus">
+      <div class="venus"></div>
+    </div>
+
+    <!-- Earth & Moon combo -->
+    <div class="orbit orbitearth">
+      <div class="earth">
+        <div class="orbitmoon">
+          <div class="moon"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="orbitmars orbit">
+      <div class="mars"></div>
+    </div>
+
+    <div class="orbitjupiter orbit">
+      <div class="jupiter"></div>
+    </div>
+
+    <div class="orbitsaturn orbit">
+      <div class="saturn"></div>
+    </div>
+
+    <div class="orbituranus orbit">
+      <div class="uranus"></div>
+    </div>
+
+    <div class="orbitneptune orbit">
+      <div class="neptune"></div>
+    </div>
+
+  </div>
+
+  <button id="infoBtn" class="info-button">&#9432; Info</button>
+
+  <div id="aboutPanel" class="aboutsection">
+    <button id="closeBtn" class="close-button">&#10006;</button>
+    <div class="about-content">
+      <h1>Our Solar System</h1>
+      <p>Simulation content dashboard.</p>
+
+      <div class="about-planets">
+        <h3>About Planets</h3>
+        <p>Our solar system features <strong>eight official planets</strong> orbiting the Sun. They are divided into two main categories based on their physical composition.</p>
+
+        <h4>The Terrestrial Planets</h4>
+        <ul>
+          <li><strong>Mercury:</strong> The closest planet to the Sun, experiencing extreme temperature shifts.</li>
+          <li><strong>Venus:</strong> The hottest planet, trapped under a thick, toxic atmosphere.</li>
+          <li><strong>Earth:</strong> Our home world, and the only known planet capable of harboring life.</li>
+          <li><strong>Mars:</strong> The "Red Planet", covered in iron oxide desert landscapes.</li>
+        </ul>
+
+        <h4>The Jovian Planets</h4>
+        <ul>
+          <li><strong>Jupiter:</strong> The largest planet in our solar system, famous for its Great Red Spot storm.</li>
+          <li><strong>Saturn:</strong> Instantly recognizable by its vast, spectacular planetary ring system.</li>
+          <li><strong>Uranus:</strong> An icy giant tilted so far that it rotates horizontally on its side.</li>
+          <li><strong>Neptune:</strong> The most distant planet, whipped by supersonic, freezing winds.</li>
+        </ul>
+      </div>
+
+      <div class="form-content">
+        <h2>Sign Up</h2>
+        <form action="">
+          <input type="text" class="input nameinput" placeholder="Name">
+          <input type="email" class="input emailinput" placeholder="Email">
+          <input type="password" class="input passwordinput" placeholder="Password">
+          <button type="submit" class="signup-button">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script..js"></script>
+</body>
+
+</html>
